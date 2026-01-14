@@ -1,0 +1,12 @@
+tupla = 0,1
+print(tupla)
+print("all()=",all(tupla))
+print("any()=",any(tupla))
+tupla=("0","1")
+print(tupla)
+print("all()=",all(tupla))
+print("any()=",any(tupla))
+tupla=(6,1,5,0,-1,4,3,9)
+print(tupla)
+print("all()=",all(tupla))
+print("any()=",any(tupla))
